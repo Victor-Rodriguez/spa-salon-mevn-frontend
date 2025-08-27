@@ -1,29 +1,47 @@
-# frontend
+# Spa Salón - Frontend
 
-This template should help get you started developing with Vue 3 in Vite.
+Frontend SPA desarrollado con Vue 3, Vite y Tailwind CSS para la gestión de citas y servicios en un salón de spa.
 
-## Recommended IDE Setup
+## Características
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Registro y autenticación de usuarios
+- Gestión de citas y servicios
+- Interfaz moderna y responsiva
+- Notificaciones interactivas
+- Integración con backend Node.js/Express
 
-## Customize configuration
+## Instalación
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+1. Clona el repositorio:
 
-## Project Setup
+   ```sh
+   git clone https://github.com/Victor-Rodriguez/spa-salon-mevn-frontend.git
+   cd spa-salon-mevn-frontend
+   ```
 
-```sh
-npm install
-```
+2. Instala las dependencias:
 
-### Compile and Hot-Reload for Development
+   ```sh
+   npm install
+   ```
 
-```sh
-npm run dev
-```
+3. Configura la URL del backend en los archivos de API si es necesario.
+4. Inicia la aplicación:
 
-### Compile and Minify for Production
+   ```sh
+   npm run dev
+   ```
 
-```sh
-npm run build
-```
+## Requisitos
+
+- Node.js >= 20
+- Backend en Node.js/Express disponible y configurado
+
+## Tecnologías
+
+- [Vue 3](https://vuejs.org/)
+- [Vite](https://vitejs.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Pinia](https://pinia.vuejs.org/)
+- [FormKit](https://formkit.com/)
+- [SweetAlert2](https://sweetalert2.github.io/)
